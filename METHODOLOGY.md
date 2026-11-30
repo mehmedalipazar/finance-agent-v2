@@ -140,6 +140,29 @@ ancak ertesi sabah raporla öğrenilir; raporu izleyen biri en erken **rapor gü
 12,30 → 12,03 aleyhte). §B/§C bu yüzden **karar kalitesini**, §E **elde edilebilir sonucu**
 ölçer; ikisi birlikte okunur ve **paranın cevabı §E'dir.**
 
+### 4.4 GÜN İÇİ GİRİŞ RİSKİ (2026-11-30; L126'nın ön-kaydının uygulanması)
+
+**Ön-kayıt (L126, 2026-09-03):** seans içi açılan pozisyonlarda giriş çıpası (gün içi
+`report_price`) ile o günün kesinleşmiş kapanışı (`entry_close`) arasındaki sapma her vakada
+ölçülür; |sapma| > %3 olan vaka sayısı n=3'e ulaştığında bu başlık yazılır. 2026-11-30'da
+n=3 oldu: VAKBN 09-02 **+%4,80** · TCKRC 10-30 **−%4,09** · TOASO 11-27 **+%4,83**
+(18 girişin diğer 15'inde |sapma| ≤ %1,84). İşaret karışıktır: iki vaka programın aleyhine,
+biri lehine çalıştı. Yani sorun yön değil **belirsizliktir**.
+
+**Kural (2026-11-30'dan itibaren, yalnızca ileriye dönük).** Bir isme yapılacak ağırlık
+ARTIŞI (yeni giriş, geri giriş veya ekleme; Bant 1/2 dağıtımı dahil) için:
+- **Yüksek oynaklık tanımı** (yeni bir eşik icat edilmedi; 7.9 öğreniminin mevcut "isme özgü
+  hareket" tanımı kullanılır): son **5 kesinleşmiş seansın** en az birinde hissenin günlük
+  getirisi, XU100'ün aynı günkü getirisinden **±3 puandan fazla** ayrışmıştır.
+- Yüksek oynaklıktaki isimde artış **yarı boyutta** yapılır (ör. 5 puanlık dağıtım → 2,5;
+  4 puanlık Bant 1 fazlalığı → 2). Kalan kısım §7.3 mekanizmasıyla devreder.
+- Kural bir kesim/trim tetiği DEĞİLDİR; mevcut ağırlığı düşürmez.
+
+**ÇÜRÜTME TESTİ (KURAL 10).** Yarıya indirilen her artışta kesilen yarı karşı-olgusal ekleme
+olarak `triggers.csv`'ye işlenir (çıpa = infaz günü settled) ve §7.3 tek-isim tavanının testiyle
+aynı formülle 60 ölçülen seans izlenir. Karşı-olgusal yarıların nakde göre toplam alfası
+**pozitifse** kural geri alınır.
+
 ## 5. Yapısal veri limitleri (bir kez burada; günlük DÜRÜSTLÜK bölümünde TEKRARLANMAZ)
 
 | Limit | Kabul edilen ikame |
