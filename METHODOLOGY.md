@@ -173,6 +173,7 @@ aynı formülle 60 ölçülen seans izlenir. Karşı-olgusal yarıların nakde g
 | `get_economic_calendar` sık boş | `get_macro_data` + `get_bond_yields` + son PPK kararı [kaynaklı] |
 | `get_news` (KAP/mynet akışı) sistematik olarak **boş** dönüyor — araç hata vermiyor, `successful_count: 1` ile sıfır kalem döndürüyor (2026-09-09'da n=4 eşiğine ulaşıldı: 08-27, 09-04, 09-08, 09-09) | Katalizör bacağının **resmî** kanıtı `get_earnings`'in **KAP bilanço tarihi + EPS beat**'idir. **Sınırı:** bilanço-dışı katalizörler (ihale, kapasite, sözleşme, ortaklık yapısı) bu araç setiyle **tespit edilemez** — bu, açıklanamayan fiyat hareketlerinin kalıcı bir kör noktasıdır ve bir hareketi "tez teyidi" saymamak için gerekçedir |
 | `get_evds_data` API anahtarı istiyor (hosted MCP'de yok) | Katalog dışı EVDS verisine güvenilmez |
+| `get_bond_yields` (TR) **veri döndürmüyor** — yalnızca metadata, araç hata vermiyor (2026-11-05'ten 12-01'e kadar çağrıldığı her gün; n≥15, aylık derin inceleme 12-01) | Tahvil eşikli tetikler (ör. L212) ölçülemez → expire edilir; makro bölümünde son PPK kararı + `get_macro_data` TÜFE kullanılır |
 | `screen_securities(bist, value_stocks)` **sayısal alan döndürmüyor** — yalnızca sembol+isim, `additional_data` boş; araç hata vermiyor (2026-09-23'te n=3 eşiğine ulaşıldı: 09-21, 09-22, 09-23) | İkinci tarama kanalı yalnızca **aday havuzu** üretir; değer sıralaması `get_financial_ratios` + `get_sector_comparison` ile yapılır |
 | `get_sector_comparison` emsaller için **EV/FAVÖK döndürmüyor** (yalnızca F/K + PD/DD) | §5.4'ün kol (ii) medyanı `get_financial_ratios` ile emsal emsal çekilir; en büyük ≥8 emsalden hesaplanır ve rapor kaç emsalle ölçüldüğünü yazar |
 | **RSI-14 iki araçta AYRIŞIYOR:** `get_technical_analysis` (Wilder) ile `scan_stocks` sistematik olarak farklı okuma döndürüyor; fark isme göre 0,1–17,1 puan (2026-09-11'de n=4 eşiğine ulaşıldı: 09-08, 09-09, 09-10, 09-11 — TUPRS'ta 14,0 / 14,0 / 17,1 / 14,0 puan). Hangisinin doğru olduğu bu araç setiyle çözülemiyor | **Kararda MUHAFAZAKÂR okuma bağlayıcıdır** (bir eşiği geçmemek lehimize ise yüksek okuma, geçmek lehimize ise düşük okuma); raporda **iki değer de** gösterilir. RSI zaten tek başına karar üretmez — §5.2 gereği yalnızca pozisyon boyutlandırmasında uyarı sinyalidir |
@@ -454,6 +455,13 @@ ateşleyen **her** ön-kayıt bir kesimdi.
    ilerletilemez. Kanal kapalıysa öğrenim "ÖLÇÜLEMİYOR" etiketiyle dondurulur.
 3. Karşıt kanıt eşiği, destekleyen kanıt eşiğinden **yüksek olamaz**. Aynı n aynı ağırlık.
 4. Bir öğrenim HİPOTEZ'den KANIT'a yalnızca §4.2 ölçümüyle **birlikte** terfi eder.
+5. **n yalnızca BAĞIMSIZ olay sayar (2026-12-01, aylık derin inceleme).** Bir vaka = yeni bir
+   (isim, olay) çifti veya yeni bir kesinti/ölçüm epizodu. Aynı ismin aynı boşluğunun ertesi gün
+   yeniden ölçülmesi, rutinin olağan bir günü (ör. "backfill ilk denemede kapandı") ve tek bir
+   gidiş-dönüş hareketinin iki bacağı **ayrı vaka sayılmaz**. Ölçüm: 2026-11 raporlarında sekiz
+   öğrenimin n'i bu yolla şişmişti (7.4 n=40 → 27, 7.12 52 → 42, 7.28 37 → 33 isim; 7.9, 7.13,
+   7.17, 7.21, 7.25'te tekrar sayımı). 11-02 derin incelemesi kuralı elle uygulamaya almıştı ama
+   METHODOLOGY'ye yazılmadığı için iki hafta içinde aşındı. Mekanik denetimi yoktur (7.20).
 
 ### 7.2 ZAMAN UFKU İLE TETİK UFKU UYUMU (v2)
 
