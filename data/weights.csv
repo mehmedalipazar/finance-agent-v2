@@ -643,3 +643,9 @@ date,ticker,weight_pct,delta_pp,trigger
 2026-12-02,TCKRC,20,0,"tetik yok -> SABIT. Settled 12-01 119,20: L244 0/3, hard tampon %32,9. Settled EMA20 (120,03) alti + §7.3 %20 tavaninda -> artis yok. bkz. rapor 2026-12-02 S3"
 2026-12-02,TOASO,8.5,0.5,"TETIK L218 (§7.3 Bant 1, fazlalik 1pp): dort bacak ✓ (settled 255,50 > EMA20 245,23; F/K 7,28 < XUSIN hedef-haric 11,30) -> +1pp; §4.4 yuksek oynaklik (11-26 +4,33) -> YARI BOYUT +0,5pp. L256 vaka 3. bkz. rapor 2026-12-02 S3"
 2026-12-02,CASH,40.5,-0.5,NAKIT %41 -> %40.5: Bant 1 dagitimi TOASO'ya 0.5pp (§4.4 yari boyut). Kalan 0.5pp fazlalik Bant 1'de devreder. bkz. rapor 2026-12-02 S3
+2026-12-03,GARAN,22,0,"tetik yok -> SABIT (KURAL 9). Settled 12-02 143,00: L27 0/3, settled RSI 53,3 >38, hard 118 tampon %21,2. Deger ✗ (4,85 > XBANK hedef-haric 4,13). bkz. rapor 2026-12-03 S3"
+2026-12-03,BIMAS,6.5,0,"tetik yok -> SABIT. Settled 12-02 370,00, hard 328 tampon %12,8. Deger ✗ (F/K 12,79 > XUHIZ hedef-haric 12,09) -> ekleme yok. bkz. rapor 2026-12-03 S3"
+2026-12-03,YKBNK,2.5,0,"tetik yok -> SABIT. Settled 12-02 32,94 > hard 31,00 (tampon %6,3). Yol 2 olculemedi (L252). Deger ✗ (5,46 > 4,13). bkz. rapor 2026-12-03 S3"
+2026-12-03,TCKRC,20,0,"tetik yok -> SABIT. Settled 12-02 115,10: L244 0/3, hard tampon %28,4. Settled EMA20 (119,56) alti 3. seans + §7.3 %20 tavaninda -> artis yok. bkz. rapor 2026-12-03 S3"
+2026-12-03,TOASO,8.75,0.25,"TETIK L218 (§7.3 Bant 1, fazlalik 0,5pp): dort bacak ✓ (settled 248,00 > EMA20 245,49; F/K 7,06 < XUSIN hedef-haric 11,07) -> +0,5pp; §4.4 (11-26 +4,33 pencerede) -> YARI BOYUT +0,25pp. L256 vaka 4. bkz. rapor 2026-12-03 S3"
+2026-12-03,CASH,40.25,-0.25,NAKIT %40.5 -> %40.25: Bant 1 dagitimi TOASO'ya 0.25pp (§4.4 yari boyut). Kalan 0.25pp fazlalik Bant 1'de devreder. bkz. rapor 2026-12-03 S3
