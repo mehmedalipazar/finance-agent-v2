@@ -661,3 +661,9 @@ date,ticker,weight_pct,delta_pp,trigger
 2026-12-07,TCKRC,20,0,"tetik yok -> SABIT. Settled 12-04 121,50 > EMA20 119,46 (dort bacak ✓) ama §7.3 %20 tavaninda -> artis yok. L244 0/3, hard tampon %35,5. bkz. rapor 2026-12-07 S3"
 2026-12-07,TOASO,9,0.25,"L218 Bant 1 (5. gun, fazlalik 0,25pp): dort bacak ✓ (F/K 7,09 < XUSIN hedef-haric 11,05; 9A faaliyet zarardan kara; Q3 KAP 11-06; settled 248,90 > EMA20 245,49). §4.4 yok -> tam boyut. bkz. rapor 2026-12-07 S3"
 2026-12-07,CASH,40,-0.25,NAKIT %40.25 -> %40.00: Bant 1 fazlaligi 0.25pp TOASO'ya (dort bacak ✓). Nakit %40 tavanina indi; Bant 1 sayaci kapanir. bkz. rapor 2026-12-07 S3
+2026-12-08,GARAN,22,0,"tetik yok -> SABIT (KURAL 9). Settled 12-07 137,10: L27 0/3 (<120), settled RSI 44,0 >38, hard 118 tampon %16,2. Deger ✗ (4,65 > XBANK hedef-haric 3,95). bkz. rapor 2026-12-08 S3"
+2026-12-08,BIMAS,6.5,0,"tetik yok -> SABIT. Settled 12-07 365,75, hard 328 tampon %11,5. Deger ✗ (F/K 12,64 > XUHIZ hedef-haric 11,58) -> ekleme yok. bkz. rapor 2026-12-08 S3"
+2026-12-08,YKBNK,0,-2.5,"POZISYON KAPANDI - L236 HARD STOP: 12-07 settled 30,90 < 31,00 (giris -%15,6, §7.4 yol 1), tek kapanis. Cikis = 12-07 settled; §E infazi 12-08 settled. bkz. rapor 2026-12-08 S2"
+2026-12-08,TCKRC,20,0,"tetik yok -> SABIT. Settled 12-07 114,80 < EMA20 119,01 (trend bacagi ✗, kesim tetigi DEGIL). L244 0/3 (<100), hard tampon %28,0. §7.3 %20 tavaninda. bkz. rapor 2026-12-08 S3"
+2026-12-08,TOASO,9,0,"tetik yok -> SABIT. Settled 12-07 247,40 > EMA20 245,67; L255 0/3 (<220), hard tampon %14,0. Bant 1 sayaci 1/3 -> dagitim yok. bkz. rapor 2026-12-08 S3"
+2026-12-08,CASH,42.5,2.5,"NAKIT %40 -> %42,5: YKBNK hard stopunun MEKANIK sonucu. §7.3 Bant 1 sayaci 1/3 (dagitim 3. ardisik gunde degerlendirilir). bkz. rapor 2026-12-08 S3.1"
