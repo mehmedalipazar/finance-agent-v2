@@ -561,6 +561,25 @@ ara okumaya bakılmadan sabitlenmiştir (§7.1 md.4). **Trim kilidi** (ikinci fi
 ölçülen seans) pozisyondaki **ilk fiyat trimi** seansından başlar; bunun mekanik denetimi
 `validate_ledger.py`'ye henüz eklenmemiştir (L246 açık kalır).
 
+### 7.4.1 HARD STOP ALT KURALININ ÇÜRÜTME TESTİ (2026-12-09; 12-08 raporu §8 7.1'de kayda geçen boşluk)
+
+**Boşluk:** §7.4 yol 1 (girişten %−15, tek kapanış) bugüne kadar **geri alma eşiği olmadan**
+yazılmıştı; §7.4'ün kendisi ise n=3 eşiğiyle yazılmıştı. §7.1 md.3 karşıt kanıt eşiğinin
+destekleyenden yüksek olmasını yasaklar; eşiksiz bir kural ise fiilen **sonsuz** karşıt kanıt
+eşiği taşır. Bu bölüm o asimetriyi kapatır.
+
+**Ölçüm (ön-kayıt, ileriye dönük):** hard stopla kapanan her pozisyonun §D "kesimin faydası"
+satırı, o ismin **60 seanslık izleme penceresi dolduğunda donan** değeriyle ölçülmüş sayılır
+(§4.2/§6.2 ile aynı ufuk). Pencere dolmadan yazılan her okuma ⏳ ara okumadır ve karara
+**girmez**. Bu tarihte üç vaka vardır (TOASO 10-19, TUPRS 11-20, YKBNK 12-07); hiçbirinin
+penceresi dolmamıştır, yani kural hiçbir **ölçülmüş** vakaya bakılarak yazılmamıştır.
+
+**Karar kuralı:** ilk **üç ölçülmüş** hard stop vakasının donmuş faydalarının toplamı
+**negatifse**, §7.4 yol 1 "TAM KESİM" yerine "**yarıya TRIM** (sermaye koruma); kalan yarı için
+ikinci hard stop girişten %−25" olarak yeniden yazılır. Toplam **pozitifse** kural aynen kalır
+ve 7.1 öğreniminin hard stop alt satırı KANIT'a terfi eder (§7.1 md.4). Eşik (n=3) §7.4'ün geri
+alma eşiğiyle aynıdır (md.3).
+
 ## 8. Tarihçe notları
 
 - v1 dönemi raporları (2026-06-16 → 09-17, 66 adet) bu repoda tutulmaz; arşiv:

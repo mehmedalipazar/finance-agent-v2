@@ -667,3 +667,8 @@ date,ticker,weight_pct,delta_pp,trigger
 2026-12-08,TCKRC,20,0,"tetik yok -> SABIT. Settled 12-07 114,80 < EMA20 119,01 (trend bacagi ✗, kesim tetigi DEGIL). L244 0/3 (<100), hard tampon %28,0. §7.3 %20 tavaninda. bkz. rapor 2026-12-08 S3"
 2026-12-08,TOASO,9,0,"tetik yok -> SABIT. Settled 12-07 247,40 > EMA20 245,67; L255 0/3 (<220), hard tampon %14,0. Bant 1 sayaci 1/3 -> dagitim yok. bkz. rapor 2026-12-08 S3"
 2026-12-08,CASH,42.5,2.5,"NAKIT %40 -> %42,5: YKBNK hard stopunun MEKANIK sonucu. §7.3 Bant 1 sayaci 1/3 (dagitim 3. ardisik gunde degerlendirilir). bkz. rapor 2026-12-08 S3.1"
+2026-12-09,GARAN,22,0,"OLCULEMEDI -> SABIT (KURAL 9). 12-08 settled yok (L257, kismi kesinti). Son olcum 12-07 137,10: L27 0/3, settled RSI 44,0 >38, hard 118 tampon %16,2. bkz. rapor 2026-12-09 S3"
+2026-12-09,BIMAS,6.5,0,"OLCULEMEDI -> SABIT. 12-08 settled yok (L257). Hard 328 tampon %11,5 @12-07. Deger ✗ (12-08 olcumu). bkz. rapor 2026-12-09 S3"
+2026-12-09,TCKRC,20,0,"OLCULEMEDI -> SABIT. 12-08 settled yok (L257). L244 0/3 (<100), hard 89,67 tampon %28,0 @12-07. §7.3 %20 tavaninda. bkz. rapor 2026-12-09 S3"
+2026-12-09,TOASO,9,0,"OLCULEMEDI -> SABIT. 12-08 settled yok (L257). L255 0/3 (<220), hard 216,96 tampon %14,0 @12-07. bkz. rapor 2026-12-09 S3"
+2026-12-09,CASH,42.5,0,"OLCULEMEDI -> SABIT %42,5. §7.3 Bant 1 sayaci 2/3; huni olculemedi (MCP kapali, KURAL 2) -> dagitim yok. 3. gun 12-10. bkz. rapor 2026-12-09 S3"
