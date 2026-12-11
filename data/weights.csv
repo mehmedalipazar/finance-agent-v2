@@ -677,3 +677,8 @@ date,ticker,weight_pct,delta_pp,trigger
 2026-12-10,TCKRC,20,0,"Tetik yok -> sabit. Settled 113,10/113,00: L244 0/3 (<100), hard 89,67 tampon %26,0. Trend ✗ (113,00 < EMA20 117,40). §7.3 %20 tavaninda. bkz. rapor 2026-12-10 S3"
 2026-12-10,TOASO,11.5,2.5,"L218 §7.3 BANT 1 GUN 3/3: nakit %42,5 > %40 uc ardisik gun; 4 bacak ✓ (F/K 7,27<10,75; 9A zarardan kara; KAP 11-06; settled 255,25>EMA20 247,07). §4.4 maks ayrisma 2,66<3 -> tam boyut. bkz. rapor 2026-12-10 S3"
 2026-12-10,CASH,40,-2.5,"L218 Bant 1 dagitimi: fazlalik 2,5pp (42,5-40) TOASO'ya, infaz 12-10 settled. Nakit %40 -> Bant 1 sayaci sifirlanir. bkz. rapor 2026-12-10 S3"
+2026-12-11,GARAN,22,0,"Tetik yok -> sabit (KURAL 9). Settled 12-10 137,30: L27 0/3 (<120), settled RSI 44,9 >38, hard 118 tampon %16,4. Deger ✗ (4,66 > XBANK hedef-haric 3,87). bkz. rapor 2026-12-11 S3"
+2026-12-11,BIMAS,6.5,0,"Tetik yok -> sabit. Settled 376,00 > hard 328 (tampon %14,6). Deger ✗ (13,00 > XUHIZ hedef-haric 11,73). bkz. rapor 2026-12-11 S3"
+2026-12-11,TCKRC,20,0,"Tetik yok -> sabit. Settled 112,00: L244 0/3 (<100), hard 89,67 tampon %24,9. Trend ✗ (112,00 < EMA20 116,88, 3. gun; kesim tetigi degil). §7.3 %20 tavaninda. bkz. rapor 2026-12-11 S3"
+2026-12-11,TOASO,11.5,0,"Tetik yok -> sabit. Settled 12-10 276,00 (+%8,13, XU100 +%0,25): 3x<220 0/3, hard tampon %27,2. 12-10 artisi bu kapanista infaz edildi. §4.4 yuksek oynaklik (+7,88pp) -> sonraki artis yari boyut. bkz. rapor 2026-12-11 S3"
+2026-12-11,CASH,40,0,"Tetik yok -> sabit. Nakit %40,0 = tavan; §7.3 Bant 1 sayaci 0 (>%40 degil). bkz. rapor 2026-12-11 S3"
