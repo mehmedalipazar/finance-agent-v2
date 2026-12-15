@@ -687,3 +687,8 @@ date,ticker,weight_pct,delta_pp,trigger
 2026-12-14,TCKRC,20,0,"Tetik yok -> sabit. Settled 12-11 111,80: L244 0/3 (<100), hard 89,67 tampon %24,7. Trend ✗ (111,80 < EMA20 116,40, 4. gun; kesim tetigi degil). §7.3 %20 tavaninda. bkz. rapor 2026-12-14 S3"
 2026-12-14,TOASO,11.5,0,"Tetik yok -> sabit. Settled 12-11 272,25 > EMA20 251,96 (trend ✓): 3x<220 0/3, hard 216,96 tampon %25,5. §4.4 yuksek oynaklik suruyor (12-10 +7,88pp, 5 seans penceresinde). bkz. rapor 2026-12-14 S3"
 2026-12-14,CASH,40,0,"Tetik yok -> sabit. Nakit %40,0 = tavan; §7.3 Bant 1 sayaci 0 (>%40 degil). bkz. rapor 2026-12-14 S3"
+2026-12-15,GARAN,22,0,"Olculemedi -> sabit (KURAL 9). 12-14 settled yok (Yahoo hisse bari bos, MCP 503; L259). Son olcum 12-11: L27 0/3, RSI 48,0, hard 118 tampon %17,6. bkz. rapor 2026-12-15 S3"
+2026-12-15,BIMAS,6.5,0,"Olculemedi -> sabit. 12-14 settled yok (L259). Son olcum 12-11: hard 328 tampon %14,6. bkz. rapor 2026-12-15 S3"
+2026-12-15,TCKRC,20,0,"Olculemedi -> sabit. 12-14 settled yok (L259). Son olcum 12-11: L244 0/3, hard 89,67 tampon %24,7. §7.3 %20 tavaninda. bkz. rapor 2026-12-15 S3"
+2026-12-15,TOASO,11.5,0,"Olculemedi -> sabit. 12-14 settled yok (L259). Son olcum 12-11: 3x<220 0/3, hard 216,96 tampon %25,5. bkz. rapor 2026-12-15 S3"
+2026-12-15,CASH,40,0,"Olculemedi -> sabit. Nakit %40 = tavan, §7.3 Bant 1 sayaci 0; huni olculemedi, dagitim yok. bkz. rapor 2026-12-15 S3"
